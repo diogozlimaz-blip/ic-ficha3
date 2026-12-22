@@ -1,4 +1,4 @@
 Comandos da Ficha 1
-ls - lista o conteudo da pasta
+ls - lista os ficheiros e pastas da pasta atual
 pwd - mostra a pasta atual
 cd - muda de pasta
