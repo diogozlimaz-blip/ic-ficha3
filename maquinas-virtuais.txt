@@ -1,0 +1,3 @@
+sudo apt update - atualiza a lista de pacotes
+sudo apt upgrade - instala as versoes mais recentes dos pacotes
+lsb_release -a - mostra a versao do Ubuntu
