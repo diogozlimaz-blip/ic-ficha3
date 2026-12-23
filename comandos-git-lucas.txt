@@ -1,0 +1,3 @@
+git init - cria um repositorio
+git add - prepara ficheiros
+git commit - regista alteracoes
