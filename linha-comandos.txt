@@ -2,3 +2,4 @@ Comandos da Ficha 1
 ls - lista os ficheiros e pastas da pasta atual
 pwd - mostra a pasta atual
 cd - muda de pasta
+mais uma nota
